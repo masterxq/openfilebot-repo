@@ -1,0 +1,100 @@
+Package: openfilebot
+Architecture: i386
+Version: 0.9.10
+Priority: extra
+Section: utils
+Maintainer: MasterxQ <masterxq@users.noreply.github.com>
+Installed-Size: 120970
+Depends: libchromaprint-tools, libjna-jni, libmediainfo0v5, libzen0v5 | libzen0t64
+Suggests: openjdk-21-jre | openjdk-22-jre | openjdk-23-jre | openjdk-24-jre | openjdk-25-jre, openjfx
+Enhances: nautilus-actions
+Filename: pool/stable/openfilebot_0.9.10_i386.deb
+Size: 26772740
+MD5sum: f5be413f07c38a61b98ab54ad67ef7f4
+SHA1: 1bea614a455680d205ef4aefcc30f819125f9b8c
+SHA256: a9608250773c05d459cbe752565243db7a081e1f05eebe668d0fd45a1e68c3f8
+SHA512: c97557d89dec07b3772e2d69dae8c8d4351c7e634b6119346aff45cd2fff89555caf2f43d99caf0b895513657f98f18b1efa32a04566528dcb5ae53c6c2d038b
+Homepage: https://github.com/masterxq/openfilebot
+Description: The ultimate TV and Movie Renamer
+ OpenFileBot is the ultimate tool for organizing and renaming your Movies, TV Shows and Anime as well as fetching subtitles and artwork. It's smart and just works.
+
+Package: openfilebot
+Architecture: i386
+Version: 0.9.6
+Priority: extra
+Section: utils
+Maintainer: MasterxQ <masterxq@users.noreply.github.com>
+Installed-Size: 120965
+Depends: libchromaprint-tools, libjna-jni, libmediainfo0v5, libzen0v5 | libzen0t64
+Suggests: openjdk-21-jre | openjdk-22-jre | openjdk-23-jre | openjdk-24-jre | openjdk-25-jre, openjfx
+Enhances: nautilus-actions
+Filename: pool/stable/openfilebot_0.9.6_i386.deb
+Size: 26779990
+MD5sum: 7e7e240be2d6d6a7382230a2f36eb99c
+SHA1: 90d03986af7641a6168769213f10c23e90c003e1
+SHA256: 2c96abeaa02e31431dfb23ace8e5324d97b363cc4bf4bd458d97e4448c2797cf
+SHA512: de6a779efd0e15aa61c3118b2384d9414eecdb21ae34bd3f251f854f4a7bfa64dcb6906be561347fcb78d055a7db21f251cce3476d53ff4d3216907312f543d0
+Homepage: https://github.com/masterxq/openfilebot
+Description: The ultimate TV and Movie Renamer
+ OpenFileBot is the ultimate tool for organizing and renaming your Movies, TV Shows and Anime as well as fetching subtitles and artwork. It's smart and just works.
+
+Package: openfilebot
+Architecture: i386
+Version: 0.9.7
+Priority: extra
+Section: utils
+Maintainer: MasterxQ <masterxq@users.noreply.github.com>
+Installed-Size: 120969
+Depends: libchromaprint-tools, libjna-jni, libmediainfo0v5, libzen0v5 | libzen0t64
+Suggests: openjdk-21-jre | openjdk-22-jre | openjdk-23-jre | openjdk-24-jre | openjdk-25-jre, openjfx
+Enhances: nautilus-actions
+Filename: pool/stable/openfilebot_0.9.7_i386.deb
+Size: 26773642
+MD5sum: 425a721e08e7d8040e1c1051e043088c
+SHA1: 0df6bcedcbe83631c11bf214bf2220466d5b01d6
+SHA256: d5e941b6faa1dfe1e37a7a62178bba2777c69806b984e0436ba929f7d7010bd2
+SHA512: f8c6b5535a30495ff917ddc62ffd794a082c0e543e7ef2d2e4556a0cbc2a61a4dbe8b4f9b243c5b5ed3422c1bb091ddf7b3eece714d5e80f5dc9aab37dd13b0a
+Homepage: https://github.com/masterxq/openfilebot
+Description: The ultimate TV and Movie Renamer
+ OpenFileBot is the ultimate tool for organizing and renaming your Movies, TV Shows and Anime as well as fetching subtitles and artwork. It's smart and just works.
+
+Package: openfilebot
+Architecture: i386
+Version: 0.9.8
+Priority: extra
+Section: utils
+Maintainer: MasterxQ <masterxq@users.noreply.github.com>
+Installed-Size: 120969
+Depends: libchromaprint-tools, libjna-jni, libmediainfo0v5, libzen0v5 | libzen0t64
+Suggests: openjdk-21-jre | openjdk-22-jre | openjdk-23-jre | openjdk-24-jre | openjdk-25-jre, openjfx
+Enhances: nautilus-actions
+Filename: pool/stable/openfilebot_0.9.8_i386.deb
+Size: 26772558
+MD5sum: 4e897bfe2147fc36146cbac981577087
+SHA1: c6e58c091735d472fdd0c1b6a88507795562923c
+SHA256: 80405f19d53862179ed943aed2e19f24ec3fd01426e2152523e4e7b18d1b5238
+SHA512: 21c2e367f2ce3065cd19faa28731dfb1707e72a923b53452a5a58ab11c5b7eae74ef9bb7694a47632653a57c5320c80b6aa6148df5da46f8fbb65f461568c9a1
+Homepage: https://github.com/masterxq/openfilebot
+Description: The ultimate TV and Movie Renamer
+ OpenFileBot is the ultimate tool for organizing and renaming your Movies, TV Shows and Anime as well as fetching subtitles and artwork. It's smart and just works.
+
+Package: openfilebot
+Architecture: i386
+Version: 0.9.9
+Priority: extra
+Section: utils
+Maintainer: MasterxQ <masterxq@users.noreply.github.com>
+Installed-Size: 120970
+Depends: libchromaprint-tools, libjna-jni, libmediainfo0v5, libzen0v5 | libzen0t64
+Suggests: openjdk-21-jre | openjdk-22-jre | openjdk-23-jre | openjdk-24-jre | openjdk-25-jre, openjfx
+Enhances: nautilus-actions
+Filename: pool/stable/openfilebot_0.9.9_i386.deb
+Size: 26778968
+MD5sum: c0d09db4f7c94634849ddadbdaee4209
+SHA1: 999ae536ca50a0222254c9b86d85af20583f4a6f
+SHA256: b04884af55a0e778905d0691b80419051f44d2b5a402a42fb23f9951fbb82134
+SHA512: c93c74f564c3065541eb2827183f42f010b2e18fa6de54671c832d24a85c67319a6a78c7baffe151472cf8dc86d384ae1dc6cce205305ab3f1a103761ae74a51
+Homepage: https://github.com/masterxq/openfilebot
+Description: The ultimate TV and Movie Renamer
+ OpenFileBot is the ultimate tool for organizing and renaming your Movies, TV Shows and Anime as well as fetching subtitles and artwork. It's smart and just works.
+

@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: testing
+Components: main
+Date: Tue, 08 Dec 2026 16:43:08 +0000
+Label: OpenFileBot
+Origin: OpenFileBot
+Suite: testing
+MD5Sum:
+ 83cd9f3b204d5e63f914ed37f0f22f1f              148 Release
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-amd64/Packages
+ 4a4dd3598707603b3f76a2378a4504aa               20 main/binary-amd64/Packages.gz
+SHA1:
+ 88b3bcacd0c551b09bab17b7f135838129479b3c              148 Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-amd64/Packages
+ a0fddd5458378c1bf3c10dd2f5c060d1347741ed               20 main/binary-amd64/Packages.gz
+SHA256:
+ 8b76cb4cd2d1e36545e5206feb7d2baf4d28a6d256d6ee8817494d9e745339e2              148 Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-amd64/Packages
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec               20 main/binary-amd64/Packages.gz
+SHA512:
+ fc5a492eee9e3eeb2f9f17fc5385d1ab9605b13a640edd0b2ef2a0725454584c94762da17d871979485ad6d32fb5b924c7526aca19471c2e37c7212abd73f7a0              148 Release
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-amd64/Packages
+ 1b46b9b08d5b338be9d732a1724795b2eab63daffde377218727c90857b79fe6a47bceed495117fcde60f7339812ef75ef4c69f82dd79fb69b6cbf8006b521f2               20 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEjPRe07D9xtmS81WAh/tIK17vr/YFAmsYM5wACgkQh/tIK17v
+r/Z1ExAAqevXHAlQqeAUd/KoQOI8aDhFrux23a2fh+1MraTpqEnpPpE6P7S4/xDk
+aTt0APd8fTspDszxIKLLufdg0TPcTxmB+FSnLMRXn/5i8jhe+IH73E0nnj8xsXc0
+4s1SDiQ0ui7DaTUo4UBgA+zXdRIpOgfHojsQIMNs4SIuCe7RwW/QnKxhoybgO5i9
+hWr30KExWllLpijOAw0te+k5fQTe7cD+mBjf6yLSEUT0uhcdL/2Nykvr5nIEZJkn
+zgR1c4MglbKGvNk6CAYSRG/g0qFIccTanlx6OKlHbtI4+inS70Rz0V9KpO2i+ne2
+6yEoUaX7vP96ckN51BxdVNeaZA6QgE9fH6tS7dbSUZ0O+2RNts7mVIc9ut6/Is/U
+1cALZLSoIQenhcKWzVpOhRPNFfuPTOCJmxJnAfEsT7nAXlb32Yjrusg5N1ZKnXGc
+3T/yjP4TB8wFQwGTNfzoN+Pn46pLzQmD7JwzLyFdR71XcA0omSIhLwe+5zLxS1z8
+oqrpH9sJFCE7rXNs62mgOQBNJVWnMuVnUyO4MPfyR5SfHgjRAZqo66wlFr9e4TQO
+GDl67KeSv0L1mqo5wBg7kaqEkah4pz/NYu+G5Juhrus+Z/hY3xSnte4jBSYafVbK
+FEWpykPhUNeqzv2lZ3Egcqhnr19RaR2V3ZMPWJL+l/aJ1BmVdIo=
+=94DF
+-----END PGP SIGNATURE-----
